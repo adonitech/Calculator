@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Calculator app</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Rubik Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- League Spartan Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="main">
+      <div class="header">
+        <h2 class="header__text">calc</h2>
+      </div>
+      <div class="viewer">
+        <!-- <textarea name="adoni" id="textarea" cols="30" rows="10"></textarea> -->
+        <input type="text" class="textarea" id="textarea" />
+      </div>
+      <!-- <div class="calculator"> -->
+      <div class="btn__container" id="btn-container">
+        <button class="btn" data-value="7">7</button>
+        <button class="btn" data-value="8">8</button>
+        <button class="btn" data-value="9">9</button>
+        <button class="btn btn--del" data-value="del">DEL</button>
+
+        <button class="btn" data-value="4">4</button>
+        <button class="btn" data-value="5">5</button>
+        <button class="btn" data-value="6">6</button>
+        <button class="btn" data-value="plus">+</button>
+
+        <button class="btn" data-value="1">1</button>
+        <button class="btn" data-value="2">2</button>
+        <button class="btn" data-value="3">3</button>
+        <button class="btn" data-value="minus">-</button>
+
+        <button class="btn" data-value="point">.</button>
+        <button class="btn" data-value="0">0</button>
+        <button class="btn" data-value="divide">/</button>
+        <button class="btn" data-value="multiply">x</button>
+        <button class="btn btn--reset" data-value="reset">RESET</button>
+        <button class="btn btn--equal" data-value="equal">=</button>
+      </div>
+      <!-- </div> -->
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  box-sizing: border-box;
+  font-family: "League Spartan", sans-serif;
+  font-weight: 700;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(222, 26%, 31%);
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  border: none;
+}
+
+.btn {
+  font-size: 3.2rem;
+  font-weight: bold;
+  font-family: inherit;
+  padding: 1.4rem 4rem;
+  width: 10rem;
+  border-radius: 0.9rem;
+  cursor: pointer;
+  color: hsl(221, 14%, 31%);
+}
+.btn:not(:nth-child(n+17)) {
+  box-shadow: 1px 3px 1px rgba(180, 165, 151, 0.877);
+}
+.btn:active {
+  transform: translateY(1px);
+}
+.btn:focus {
+  outline: 1px solid red;
+}
+.btn__container {
+  width: 100%;
+  background-color: hsl(224, 36%, 15%);
+  padding: 3rem 2.4rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.4rem;
+  justify-items: center;
+  border-radius: 0.9rem;
+}
+.btn--del {
+  padding: 0;
+  font-size: 2.4rem;
+  background-color: hsl(225, 21%, 49%);
+  box-shadow: 0 3px 1px hsl(224, 28%, 35%) !important;
+  color: #fff;
+}
+.btn--reset {
+  font-size: 2.4rem;
+  grid-column: 1/3;
+  width: 100% !important;
+  background-color: hsl(225, 21%, 49%);
+  box-shadow: 0 3px 1px hsl(224, 28%, 35%);
+  color: #fff;
+}
+.btn--equal {
+  background-color: hsl(6, 100%, 48%);
+  grid-column: 3/-1;
+  width: 100% !important;
+  box-shadow: 1px 3px 1px hsl(6, 70%, 34%);
+  color: #fff;
+}
+
+.main {
+  display: inline-block;
+  width: 53rem;
+  height: 100vh;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.header {
+  margin-bottom: 4rem;
+}
+.header__text {
+  color: #fff;
+  display: inline-block;
+  font-size: 3.6rem;
+}
+
+.viewer {
+  margin-bottom: 2rem;
+}
+
+.textarea {
+  width: 100%;
+  text-align: right;
+  direction: ltr;
+  padding: 4rem 2.4rem;
+  font-family: inherit;
+  color: #fff;
+  background-color: hsl(224, 36%, 15%);
+  font-size: 4rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 0.9rem;
+  outline: none;
+}
+
+/*# sourceMappingURL=style.css.map */
